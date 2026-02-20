@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 69px 100px;
+}
+.links{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.search img{
+    width: 453px;
+}
+a{
+    text-decoration: none;
+    font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+color: #274C5B;
+line-height: 100%;
+letter-spacing: 0%;
+}
+span{
+font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color: #525C60;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: right;
+}
+h6{
+    font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+color: #274C5B;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: right;
+}
+h3{
+    font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+color: #274C5B;
+line-height: 100%;
+letter-spacing: 0%;
+}
+footer{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 90px;
+    padding: 100px;
+}
+.contact{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.contact2{
+    text-align: end;
+        display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.contact1{
+    text-align: start;
+        /* display: flex;
+    flex-direction: column;
+    gap: 32px; */
+}
+.end{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+padding: 22px;
+}
+header img{
+    width: 100%;
+}
+.first{
+    display: flex;
+    align-items: center;
+    padding: 100px 20px;
+    justify-content: space-between;
+}
+.firstext{
+    display: flex;
+    flex-direction: column;
+    gap: 39px;
+    text-align: end;
+    justify-content: end;
+    align-items: end;
+}
+.firstext1{
+    display: flex;
+    flex-direction: column;
+    gap: 39px;
+    justify-content: end;
+    align-items: end;
+}
+.texts{
+        display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+p{
+    font-family: Open Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color: #525C60;
+line-height: 165%;
+letter-spacing: 0%;
+}
+h5{
+    font-family: Roboto;
+font-weight: 500;
+font-style: Medium;
+font-size: 25px;
+color: #274C5B;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.video{
+  background-image: url(./Videos.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 1073px;
+  margin-bottom: 140px;
+  margin-top: 100px;
+}
